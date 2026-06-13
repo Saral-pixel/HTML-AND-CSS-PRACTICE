@@ -1,0 +1,359 @@
+body {
+    height: 4000px;
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-profile {
+    width: 175px;
+    margin: 20px;
+    border: 1px solid rgb(230, 230, 230);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    padding-bottom: 10px;
+    margin-bottom: 100px;
+}
+
+.container-profile img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.name {
+    margin: 5px 0px 0px 8px;
+    font-weight: 575;
+    font-size: 18px;
+}
+
+.Mutual {
+    margin: 4px 0px 0px 8px;
+    font-size: 15px;
+    color: rgb(96, 96, 96);
+    font-weight: 515;
+}
+
+.add {
+    margin: 9px 0px 0px 8px;
+    padding: 6px 12px 6px 12px;
+    border: 2px solid rgb(47, 156, 245);
+    background-color: rgb(47, 156, 245);
+    border-radius: 2px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.add:hover {
+    background-color: rgb(20, 121, 204);
+    border: 2px solid rgb(20, 121, 204);
+    transition: 0.2s;
+}
+
+.add:active {
+    opacity: 0.8;
+}
+
+.grid-friends {
+    display: grid;
+    grid-template-columns: 175px 175px 175px;
+    gap: 20px;
+}
+
+.add-2 {
+    margin: 9px 0px 0px 8px;
+    padding: 5px 14px 5px 14px;
+    border: 2px solid rgb(47, 156, 245);
+    background-color: rgb(47, 156, 245);
+    border-radius: 50px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.add-2:hover {
+    background-color: rgb(20, 121, 204);
+    border: 2px solid rgb(20, 121, 204);
+    transition: 0.2s;
+}
+
+.add-2:active {
+    opacity: 0.8;
+}
+
+#search1 {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px 0px 10px 12px;
+    font-size: 17px;
+    outline: 0;
+    border: 1px solid rgb(204, 200, 200);
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+#search1:hover,
+#search1:focus {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#search2 {
+    width: 100%;
+    max-width: 650px;
+    padding: 14px 0px 14px 15px;
+    font-size: 17px;
+    outline: 0;
+    border: 1px solid rgb(204, 200, 200);
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+#search2:hover,
+#search2:focus {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.agree-join {
+    cursor: pointer;
+    padding: 15px 120px;
+    border: 0;
+    border-radius: 25px;
+    color: #fff;
+    background-color: rgb(10, 102, 194);
+    font-weight: bold;
+    font-size: 17px;
+    margin: 15px 15px 15px 0px;
+    transition: 0.15s;
+    display: block;
+    width: 350px;
+}
+
+.agree-join:hover {
+    background-color: rgb(2, 90, 179);
+    color: rgb(223, 221, 221);
+    transition: 0.08s;
+}
+
+.agree-join:active {
+    opacity: 0.8;
+}
+
+.email {
+    font-size: 14px;
+    display: block;
+    color: rgb(31, 31, 31);
+    margin: 0px 0px 10px 0px;
+}
+
+.email-search {
+    width: 100%;
+    max-width: 350px;
+    outline: 0;
+    padding: 9px 0px 9px 10px;
+    font-size: 14px;
+    border: 1px solid rgb(204, 200, 200);
+    border-radius: 8px;
+}
+
+.email-search:hover,
+.email-search:focus {
+    box-shadow: 0px 4px 12px rgb(0, 0, 0, 0.15);
+}
+
+.codeofconduct {
+    font-size: 14px;
+    margin: 18px 0px;
+    color: rgb(31, 31, 31);
+}
+
+.one {
+    width: 375px;
+    height: 125px;
+    background-color: rgb(31, 31, 31);
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+.install {
+    margin: 0;
+    margin-left: 15px;
+    color: #FFF;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.details {
+    color: rgb(161, 161, 161);
+    margin-left: 15px;
+}
+
+.tweet-grid {
+    display: grid;
+    grid-auto-rows: min-content;
+    gap: 15px;
+    margin-bottom: 100px;
+}
+
+.tweet-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgb(223, 221, 221);
+    border-radius: 8px;
+    background-color: #fff;
+    padding: 12px 0;
+}
+
+.cinamon-container {
+    width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cinamon {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#tweet-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+    padding-right: 15px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.info h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.tweet-msg {
+    margin: 0;
+    color: rgb(80, 79, 79);
+    font-size: 15px;
+}
+
+.tweet {
+    padding: 0px 16px;
+    height: 36px;
+    background-color: rgb(29, 155, 240);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.tweet:hover {
+    background-color: rgb(4, 118, 194);
+    transition: 0.08s;
+}
+
+.tweet:active {
+    opacity: 0.9;
+}
+
+.notification-container {
+    width: 100%;
+    max-width: 350px;
+    border: 1.5px solid rgb(8, 119, 230);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.home,
+.notification,
+.messages {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.count {
+    background-color: rgb(14, 113, 179);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 10px;
+}
+
+.head {
+    height: 100px;
+    background-color: #8e6396;
+    width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left {
+    padding-left: 25px;
+    color: #fff;
+    font-weight: 550;
+    font-size: 18px;
+    width: 150px;
+}
+
+.mid {
+    width: 100%;
+    max-width: 450px;
+}
+
+.search {
+    width: 100%;
+    max-width: 450px;
+    padding: 10px 0px 10px 15px;
+    font-size: 18px;
+    outline: 0;
+    border-radius: 22px;
+    border: 1px solid rgb(223, 221, 221);
+}
+
+.search:focus {
+    box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+}
+
+.get-started {
+    padding: 8px 7px;
+    background-color: #8e6396;
+    border: 1.5px solid #fff;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.get-started:active {
+    box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.15);
+}
